@@ -33,5 +33,7 @@ All links are relative, so the site works under the `/TuneNote/` path.
 
 ## Before release
 
-- Replace the email placeholder in `support.html`, `privacy.html` and `terms.html` in every language folder. It is highlighted on the page and always starts with `support@example.com`, followed by a localized "(replace before release)" note; find every copy with `grep -rn 'support@example.com' docs`.
 - If the policy changes, update the effective date (currently 2026-12-06) on the privacy and terms pages in every language.
+
+
+Support contact: GitHub Issues on this public repository (https://github.com/octofox1357/TuneNote/issues). No email address is published.
