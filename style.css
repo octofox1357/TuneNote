@@ -101,6 +101,30 @@ footer.site .wrap { padding-top: 16px; padding-bottom: 24px; }
 
 footer.site a { margin-right: 12px; }
 
+nav.langs {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 12px;
+  font-size: 0.85rem;
+}
+
+nav.langs a { margin: 0; white-space: nowrap; }
+
+nav.langs a[aria-current="page"] {
+  color: var(--fg);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+html:lang(ja) body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", "Yu Gothic UI", Meiryo, "Noto Sans JP", sans-serif;
+}
+
+html:lang(zh-Hans) body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Segoe UI", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
 @media (max-width: 480px) {
   body { font-size: 16px; }
   h1 { font-size: 1.6rem; }
